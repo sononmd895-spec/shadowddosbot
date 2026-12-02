@@ -1,0 +1,7 @@
+telethon
+pytgcalls
+pygithub
+colorama
+requests
+cryptg
+python-socks[asyncio]
